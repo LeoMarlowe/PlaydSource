@@ -486,6 +486,15 @@
       },
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "1",
+          "date": "2026-11-29T00:59:30Z",
+          "localizedDescription": "Background themes: keep Vault black or choose Nyx, the pixel-art nebula from Playd, in seven colours with a visibility slider. Logos for any shop, recharge texts stay out of the Inbox, phone company receipts attach to their payments, and Jev can make the quick decisions.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.0.7/Money.ipa",
+          "size": 4337091,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "1",
           "date": "2026-11-28T12:10:52Z",
