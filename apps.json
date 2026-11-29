@@ -486,6 +486,15 @@
       },
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "1",
+          "date": "2026-11-29T15:47:38Z",
+          "localizedDescription": "Receipts from any shop, biller, app or InstaPay attach to the payment they confirm, so it counts once with any fee noted. InstaPay's notice and your bank's text for one transfer merge, and receipts waiting in the Inbox are read again.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.0.8/Money.ipa",
+          "size": 4348890,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "1",
           "date": "2026-11-29T00:59:30Z",
