@@ -20,6 +20,14 @@
       },
       "versions": [
         {
+          "version": "3.7.2",
+          "buildVersion": "72",
+          "date": "2026-11-29T17:44:09Z",
+          "localizedDescription": "Find missing covers and wide artwork when you open a game's details. A generated backdrop appears when artwork is unavailable, including offline.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/v3.7.2/Playd.ipa",
+          "size": 9781660
+        },
+        {
           "version": "3.7.1",
           "buildVersion": "71",
           "date": "2026-11-20T22:38:34Z",
