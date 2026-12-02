@@ -502,6 +502,15 @@
       },
       "versions": [
         {
+          "version": "1.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-02T00:43:50Z",
+          "localizedDescription": "Automatic SMS shortcut capture without missing-sender blocking, Arabic and English InstaPay and bank transfers classified directly as Transfers, and Transfers unlocked across iPhone and Windows Desktop for external person-to-person incoming and outgoing transfers.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.1.0/Money.ipa",
+          "size": 4521629,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.0.9",
           "buildVersion": "1",
           "date": "2026-11-30T22:00:20Z",
