@@ -502,6 +502,15 @@
       },
       "versions": [
         {
+          "version": "1.1.2",
+          "buildVersion": "1",
+          "date": "2026-12-05T12:21:02Z",
+          "localizedDescription": "Fixes the crash when tapping notifications, resolves CIB & Egyptian bank sender alerts without phantom Unknown sender warnings, and counts outgoing InstaPay fees (0.1%, EGP 0.50–20) across balances, spending, insights, and editable transaction details.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.1.2/Money.ipa",
+          "size": 4552690,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "1",
           "date": "2026-12-03T03:15:27Z",
