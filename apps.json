@@ -502,6 +502,15 @@
       },
       "versions": [
         {
+          "version": "1.1.3",
+          "buildVersion": "1",
+          "date": "2026-12-13T16:04:04Z",
+          "localizedDescription": "Faster, lossless background SMS and notification capture that never drops alerts on timeouts or lock screens, optional SMS Sender filtering to ignore personal chats, native Apple Pay tap tracking with automatic bank SMS deduplication, and an upgraded Automatic tracking guide.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.1.3/Money.ipa",
+          "size": 4597129,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.1.2",
           "buildVersion": "1",
           "date": "2026-12-05T12:21:02Z",
