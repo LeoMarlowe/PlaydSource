@@ -502,6 +502,15 @@
       },
       "versions": [
         {
+          "version": "1.1.5",
+          "buildVersion": "1",
+          "date": "12/16/2026 11:52:17",
+          "localizedDescription": "- Egyptian wallets now use your phone number instead of bank account or card digits across onboarding, account settings, SMS/InstaPay transfer matching, and Money Desktop.\n- Account balances reported in bank and wallet messages are now trusted and aligned automatically by default instead of showing \"Balance needs aligning\", including after Apple Pay/SMS merges and Inbox review.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.1.5/Money.ipa",
+          "size": 4610272,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.1.4",
           "buildVersion": "1",
           "date": "2026-12-16T11:23:43Z",
