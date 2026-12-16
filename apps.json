@@ -502,6 +502,15 @@
       },
       "versions": [
         {
+          "version": "1.1.4",
+          "buildVersion": "1",
+          "date": "2026-12-16T11:23:43Z",
+          "localizedDescription": "Bundles one-tap ready-made iOS 27 shortcuts for Track Bank SMS (with stacked English & Arabic currency triggers passing Content and Sender), Track Apple Pay, and Track Bank Notification, and simplifies the Automatic tracking setup screens.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.1.4/Money.ipa",
+          "size": 4588579,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.1.3",
           "buildVersion": "1",
           "date": "2026-12-13T16:04:04Z",
