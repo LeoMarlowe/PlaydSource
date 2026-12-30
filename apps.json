@@ -510,6 +510,15 @@
       },
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T14:06:57Z",
+          "localizedDescription": "- Universal icon & brand engine: built-in Brandfetch, Logo.dev, App Store (Egypt & global), and 275,000+ Iconify icons with live interactive icon/brand search on transactions, accounts, subscriptions, and categories (synced with Desktop), plus smart business-type fallback icons.\n- Export transactions as an official A4 bank-style Statement of Account PDF or standard CSV on both iOS and Desktop.\n- Seamless offline Apple Intelligence fallback whenever internet is unavailable.\n- Fixed Home safe-to-spend math, moved Recent transactions directly under Net Worth, removed For your attention, stopped quiet-source reminder notifications, and fixed Subscriptions to always look ahead.\n- App-wide polish: smooth Activity multi-select, red swipe-to-delete, calm sage toggles, ordinal date pickers with Payday date windows, and one-screen keypads.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.2.0/Money.ipa",
+          "size": 4851173,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.1.5",
           "buildVersion": "1",
           "date": "2026-12-16T11:52:17Z",
