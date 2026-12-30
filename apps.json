@@ -510,6 +510,15 @@
       },
       "versions": [
         {
+          "version": "1.2.2",
+          "buildVersion": "1",
+          "date": "2026-12-30T14:57:27Z",
+          "localizedDescription": "- Restored 100% native iOS Liquid Glass 4 + 1 TabView (matching Playd): uses native TabView with .tabViewStyle(.sidebarAdaptable), .tabBarMinimizeBehavior(.onScrollDown), and .tabViewSearchActivation(.searchTabSelection) so the tab bar splits into 4 + 1, minimizes natively into 2 circles on scroll, and supports native press-and-drag scrubbing between tabs.\n- Accounting & PDF/CSV Export fixes across iOS and Desktop:\n  * Own-account transfers (linked transfers, Transfer-categorized moves, ATM cash withdrawals) and balance adjustments never count as spending or income in PDF statements, Insights, or CSV Analytics.\n  * Refunds cancel out spending instead of counting as income everywhere: PDF statements, Insights Favourite Places (byMerchant), Activity daily spending headers, and Insights Category Drill-Down.\n  * Fixed This Month / Last 90 Days / This Year export date bounds so same-day transactions are never dropped.\n  * CSV exports now include Counter account, Fee, and Analytics classification columns for accurate spreadsheet/AI analysis.\n- Faster, smoother 120Hz iOS Home & Insights (from PR #10): moved full-ledger Home and Insights analytics off the main thread into revision-keyed async snapshots, cached MoneyStore.inbox, and indexed debt payments in MoneyCore Insights.\n- Faster Desktop Insights & lookups (from PR #14): pre-indexed Snapshot lookups for accounts, categories, and historical FX rates (~80x faster analytics on large ledgers).",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.2.2/Money.ipa",
+          "size": 4889271,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.2.1",
           "buildVersion": "1",
           "date": "2026-12-30T14:30:18Z",
