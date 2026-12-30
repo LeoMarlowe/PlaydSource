@@ -510,6 +510,15 @@
       },
       "versions": [
         {
+          "version": "1.2.1",
+          "buildVersion": "1",
+          "date": "2026-12-30T14:30:18Z",
+          "localizedDescription": "- True 120Hz ProMotion & butter-smooth scrolling: enabled CADisableMinimumFrameDurationOnPhone, added Frame-0 synchronous RAM logo/icon caches and O(1) per-transaction logo resolution so scrolling never hops actors or re-scans catalogs on the main thread.\n- Split 4 + 1 Liquid Glass bottom bar: Home, Activity, Insights, and Renewals grouped in a Liquid Glass pill on the left with Ask separated into a floating Liquid Glass circle on the right.\n- Fixed consolidated Bank Statement PDF closing balance math on both iOS and Desktop: internal transfers & ATM withdrawals between your own accounts now net accurately across all scoped accounts so the statement closing balance matches your live ledger balance to the exact piaster.\n- Fixed WE (and Vodafone, Orange, e&) matching telecom wallet icons instead of the telecom/ISP logos.\n- Manually chosen brand icons now automatically apply to all other payments at that brand (including branch/suffix variants) across both iOS and Desktop.\n- Polished New Transaction (QuickAdd) layout: removed empty gap above the keypad and duplicate Add button for a balanced one-screen layout.",
+          "downloadURL": "https://github.com/LeoMarlowe/PlaydSource/releases/download/money-v1.2.1/Money.ipa",
+          "size": 4878083,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "1",
           "date": "2026-12-30T14:06:57Z",
